@@ -1,0 +1,11 @@
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Domain/bin/Debug/net8.0/SupportHoursAnalytics.Domain.deps.json
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Domain/bin/Debug/net8.0/SupportHoursAnalytics.Domain.dll
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Domain/bin/Debug/net8.0/SupportHoursAnalytics.Domain.pdb
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Domain/obj/Debug/net8.0/SupportHoursAnalytics.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Domain/obj/Debug/net8.0/SupportHoursAnalytics.Domain.AssemblyInfoInputs.cache
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Domain/obj/Debug/net8.0/SupportHoursAnalytics.Domain.AssemblyInfo.cs
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Domain/obj/Debug/net8.0/SupportHoursAnalytics.Domain.csproj.CoreCompileInputs.cache
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Domain/obj/Debug/net8.0/SupportHoursAnalytics.Domain.dll
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Domain/obj/Debug/net8.0/refint/SupportHoursAnalytics.Domain.dll
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Domain/obj/Debug/net8.0/SupportHoursAnalytics.Domain.pdb
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Domain/obj/Debug/net8.0/ref/SupportHoursAnalytics.Domain.dll

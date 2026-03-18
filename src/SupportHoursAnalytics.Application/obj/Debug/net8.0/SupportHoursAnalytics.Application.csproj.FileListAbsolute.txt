@@ -1,0 +1,15 @@
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Application/bin/Debug/net8.0/SupportHoursAnalytics.Application.deps.json
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Application/bin/Debug/net8.0/SupportHoursAnalytics.Application.dll
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Application/bin/Debug/net8.0/SupportHoursAnalytics.Application.pdb
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Application/bin/Debug/net8.0/SupportHoursAnalytics.Domain.dll
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Application/bin/Debug/net8.0/SupportHoursAnalytics.Domain.pdb
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Application/obj/Debug/net8.0/SupportHoursAnalytics.Application.csproj.AssemblyReference.cache
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Application/obj/Debug/net8.0/SupportHoursAnalytics.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Application/obj/Debug/net8.0/SupportHoursAnalytics.Application.AssemblyInfoInputs.cache
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Application/obj/Debug/net8.0/SupportHoursAnalytics.Application.AssemblyInfo.cs
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Application/obj/Debug/net8.0/SupportHoursAnalytics.Application.csproj.CoreCompileInputs.cache
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Application/obj/Debug/net8.0/SupportH.C7C6B558.Up2Date
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Application/obj/Debug/net8.0/SupportHoursAnalytics.Application.dll
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Application/obj/Debug/net8.0/refint/SupportHoursAnalytics.Application.dll
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Application/obj/Debug/net8.0/SupportHoursAnalytics.Application.pdb
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Application/obj/Debug/net8.0/ref/SupportHoursAnalytics.Application.dll

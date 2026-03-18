@@ -1,0 +1,17 @@
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Infrastructure/bin/Debug/net8.0/SupportHoursAnalytics.Infrastructure.deps.json
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Infrastructure/bin/Debug/net8.0/SupportHoursAnalytics.Infrastructure.dll
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Infrastructure/bin/Debug/net8.0/SupportHoursAnalytics.Infrastructure.pdb
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Infrastructure/bin/Debug/net8.0/SupportHoursAnalytics.Application.dll
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Infrastructure/bin/Debug/net8.0/SupportHoursAnalytics.Domain.dll
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Infrastructure/bin/Debug/net8.0/SupportHoursAnalytics.Application.pdb
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Infrastructure/bin/Debug/net8.0/SupportHoursAnalytics.Domain.pdb
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Infrastructure/obj/Debug/net8.0/SupportHoursAnalytics.Infrastructure.csproj.AssemblyReference.cache
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Infrastructure/obj/Debug/net8.0/SupportHoursAnalytics.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Infrastructure/obj/Debug/net8.0/SupportHoursAnalytics.Infrastructure.AssemblyInfoInputs.cache
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Infrastructure/obj/Debug/net8.0/SupportHoursAnalytics.Infrastructure.AssemblyInfo.cs
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Infrastructure/obj/Debug/net8.0/SupportHoursAnalytics.Infrastructure.csproj.CoreCompileInputs.cache
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Infrastructure/obj/Debug/net8.0/SupportH.7340EC93.Up2Date
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Infrastructure/obj/Debug/net8.0/SupportHoursAnalytics.Infrastructure.dll
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Infrastructure/obj/Debug/net8.0/refint/SupportHoursAnalytics.Infrastructure.dll
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Infrastructure/obj/Debug/net8.0/SupportHoursAnalytics.Infrastructure.pdb
+/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Infrastructure/obj/Debug/net8.0/ref/SupportHoursAnalytics.Infrastructure.dll

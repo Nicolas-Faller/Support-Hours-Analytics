@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "SJYUACypqcY=",
+  "success": true,
+  "projectFilePath": "/home/nicolas/Documents/Support-Hours-Analytics/src/SupportHoursAnalytics.Domain/SupportHoursAnalytics.Domain.csproj",
+  "expectedPackageFiles": [
+    "/home/nicolas/.nuget/packages/microsoft.netcore.app.ref/8.0.21/microsoft.netcore.app.ref.8.0.21.nupkg.sha512",
+    "/home/nicolas/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.21/microsoft.aspnetcore.app.ref.8.0.21.nupkg.sha512"
+  ],
+  "logs": []
+}
